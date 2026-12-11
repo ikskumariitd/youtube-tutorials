@@ -1,0 +1,26 @@
+{
+  "_comment": "CCA-F Lab 02 — Project-level .mcp.json (Task 2.4) + Structured Error Response Contract (Task 2.2)",
+  "mcpServers": {
+    "github-team": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+      }
+    },
+    "billing-readonly": {
+      "command": "node",
+      "args": ["./mcp/billing-server.js"],
+      "env": {
+        "BILLING_API_KEY": "${BILLING_API_KEY}"
+      }
+    }
+  },
+  "_structured_error_example": {
+    "isError": true,
+    "errorCategory": "TRANSIENT_RATE_LIMIT",
+    "isRetryable": true,
+    "retryAfterSec": 5,
+    "message": "Billing API returned 429; retry after 5s or escalate if 3 attempts fail."
+  }
+}

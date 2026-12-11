@@ -1,0 +1,30 @@
+# YouTube AI & Cloud Engineering Tutorials — Companion Repository
+
+Official companion code, exam cheat sheets, timed practice exams, and zero-API-key hands-on labs for our YouTube engineering crash courses.
+
+Star this repo to get notified as new full-length crash courses, labs, and certification guides drop!
+
+---
+
+## Courses
+
+| # | Course | Topics Covered | Companion Folder |
+| :-: | :--- | :--- | :--- |
+| **01** | **Claude Certified Architect – Foundations (CCA-F) Full Crash Course** *(46 min · Zero Fluff)* | All 5 official domains (`29` task statements), `17` timed exam scenarios, Top 15 Exam Traps & 5 zero-API-key labs | [`cca-f-crash-course/`](cca-f-crash-course/) |
+
+---
+
+## Quick Start
+
+Clone the full repo or browse any course folder directly on GitHub:
+
+```bash
+git clone https://github.com/ikskumariitd/youtube-tutorials.git
+cd youtube-tutorials/cca-f-crash-course
+```
+
+All code labs are self-contained and run locally with zero paid API keys required.
+
+## License
+
+Released under the [MIT License](LICENSE).
