@@ -1,6 +1,6 @@
 # Claude Certified Architect – Foundations (CCA-F) · Companion Study Repo
 
-Official companion repository for the **CCA-F Complete 5-Domain Video Crash Course** covering **100% of all 5 exam domains** and **all 29 official task statements**.
+Official companion repository for the **[CCA-F Complete 5-Domain Video Crash Course on CertPathways](https://youtu.be/xd84bI0q1oI)** covering **100% of all 5 exam domains** and **all 29 official task statements**.
 
 ## Exam Blueprint & Quick Navigation
 

@@ -8,9 +8,9 @@ Star this repo to get notified as new full-length crash courses, labs, and certi
 
 ## Courses
 
-| # | Course | Topics Covered | Companion Folder |
+| # | Course | Topics Covered | Video & Repo |
 | :-: | :--- | :--- | :--- |
-| **01** | **Claude Certified Architect – Foundations (CCA-F) Full Crash Course** *(46 min · Zero Fluff)* | All 5 official domains (`29` task statements), `17` timed exam scenarios, Top 15 Exam Traps & 5 zero-API-key labs | [`cca-f-crash-course/`](cca-f-crash-course/) |
+| **01** | **Claude Certified Architect – Foundations (CCA-F) Full Crash Course** *(46 min · Zero Fluff)* | All 5 official domains (`29` task statements), `17` timed exam scenarios, Top 15 Exam Traps & 5 zero-API-key labs | [Watch on YouTube](https://youtu.be/xd84bI0q1oI) · [`cca-f-crash-course/`](cca-f-crash-course/) |
 
 ---
 
